@@ -29,6 +29,7 @@ export function AuthProvider({ children }: AuthProviderProps) {
     return stored ? JSON.parse(stored) : null;
   });
   const [loading, setLoading] = useState(true);
+  
 
   useEffect(() => {
     // Simulate async behavior (like API call delay)
